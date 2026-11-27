@@ -1,2 +1,6 @@
 # built-environment-lab
 Daily research, notes and tools on architecture, AI, data centers and the built environment.
+
+## Notes
+
+- [2026-11-27 — Liquid Cooling for AI Data Centers: Direct-to-Chip vs. Immersion](notes/2026-11-27-liquid-cooling-ai-data-centers.md)
