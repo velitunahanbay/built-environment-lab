@@ -5,3 +5,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 
 - [2026-11-27 — Liquid Cooling for AI Data Centers: Direct-to-Chip vs. Immersion](notes/2026-11-27-liquid-cooling-ai-data-centers.md)
 - [2026-11-28 — Passive Design for Mediterranean Villas: Cooling-First Architecture](notes/2026-11-28-passive-design-mediterranean-villas.md)
+- [2026-11-29 — AI Tools for the Built Environment: From Generative Design to the Construction Site](notes/2026-11-29-ai-tools-built-environment.md)
