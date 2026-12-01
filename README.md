@@ -7,3 +7,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-11-28 — Passive Design for Mediterranean Villas: Cooling-First Architecture](notes/2026-11-28-passive-design-mediterranean-villas.md)
 - [2026-11-29 — AI Tools for the Built Environment: From Generative Design to the Construction Site](notes/2026-11-29-ai-tools-built-environment.md)
 - [2026-11-30 — Embodied Carbon in Residential Construction: Materials, Measurement, and the LEED v5 Shift](notes/2026-11-30-embodied-carbon-residential-construction.md)
+- [2026-12-01 — Smart Buildings: From BMS to Building Operating Systems — IoT, Digital Twins, and the Retrofit Path](notes/2026-12-01-smart-buildings-digital-twins-retrofit.md)
