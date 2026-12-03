@@ -9,3 +9,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-11-30 — Embodied Carbon in Residential Construction: Materials, Measurement, and the LEED v5 Shift](notes/2026-11-30-embodied-carbon-residential-construction.md)
 - [2026-12-01 — Smart Buildings: From BMS to Building Operating Systems — IoT, Digital Twins, and the Retrofit Path](notes/2026-12-01-smart-buildings-digital-twins-retrofit.md)
 - [2026-12-02 — Construction Project Management: Lean Scheduling and the Last Planner System](notes/2026-12-02-construction-project-management-last-planner.md)
+- [2026-12-03 — Data Center Site Selection in the Power-Constrained Era: Power First, Land Second](notes/2026-12-03-data-center-site-selection-power-first.md)
