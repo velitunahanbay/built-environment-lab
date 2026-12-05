@@ -11,3 +11,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-02 — Construction Project Management: Lean Scheduling and the Last Planner System](notes/2026-12-02-construction-project-management-last-planner.md)
 - [2026-12-03 — Data Center Site Selection in the Power-Constrained Era: Power First, Land Second](notes/2026-12-03-data-center-site-selection-power-first.md)
 - [2026-12-04 — Internal Insulation for Solid Walls: A Moisture Gate Before Tender](notes/2026-12-04-solid-wall-insulation-moisture-gate.md)
+- [2026-12-05 — Flood Resilience for a Ground-Floor Restaurant Retrofit: What to Buy Before the Fit-Out](notes/2026-12-05-flood-resilience-restaurant-retrofit.md)
