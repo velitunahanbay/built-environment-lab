@@ -12,3 +12,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-03 — Data Center Site Selection in the Power-Constrained Era: Power First, Land Second](notes/2026-12-03-data-center-site-selection-power-first.md)
 - [2026-12-04 — Internal Insulation for Solid Walls: A Moisture Gate Before Tender](notes/2026-12-04-solid-wall-insulation-moisture-gate.md)
 - [2026-12-05 — Flood Resilience for a Ground-Floor Restaurant Retrofit: What to Buy Before the Fit-Out](notes/2026-12-05-flood-resilience-restaurant-retrofit.md)
+- [2026-12-06 — Data Centre Waste Heat: Qualify the Heat Customer Before Buying the Heat Pump](notes/2026-12-06-data-centre-heat-offtake.md)
