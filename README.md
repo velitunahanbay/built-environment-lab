@@ -13,3 +13,6 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-04 — Internal Insulation for Solid Walls: A Moisture Gate Before Tender](notes/2026-12-04-solid-wall-insulation-moisture-gate.md)
 - [2026-12-05 — Flood Resilience for a Ground-Floor Restaurant Retrofit: What to Buy Before the Fit-Out](notes/2026-12-05-flood-resilience-restaurant-retrofit.md)
 - [2026-12-06 — Data Centre Waste Heat: Qualify the Heat Customer Before Buying the Heat Pump](notes/2026-12-06-data-centre-heat-offtake.md)
+- [2026-12-07 — Textile Dyehouse Retrofits: Measure the Batch Before Sizing Heat Recovery](notes/2026-12-07-textile-dyehouse-utility-baseline.md)
+- [2026-12-08 — Conference Hall Fit-Out: Freeze the Escape Capacity Before the Furniture Plan](notes/2026-12-08-assembly-fit-out-escape-capacity.md)
+- [2026-12-09 — Office Fit-Out: Prove the Outdoor Air Before Adding Meeting Room Seats](notes/2026-12-09-meeting-room-outdoor-air-fit-out.md)
