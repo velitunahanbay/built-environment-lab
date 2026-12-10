@@ -16,4 +16,5 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-07 — Textile Dyehouse Retrofits: Measure the Batch Before Sizing Heat Recovery](notes/2026-12-07-textile-dyehouse-utility-baseline.md)
 - [2026-12-08 — Conference Hall Fit-Out: Freeze the Escape Capacity Before the Furniture Plan](notes/2026-12-08-assembly-fit-out-escape-capacity.md)
 - [2026-12-09 — Office Fit-Out: Prove the Outdoor Air Before Adding Meeting Room Seats](notes/2026-12-09-meeting-room-outdoor-air-fit-out.md)
+- [2026-12-10 — Phased Hotel Refurbishment: Release Rooms Only After Water-System Sign-Off](notes/2026-12-10-hotel-water-reopening-gate.md)
 - [2026-12-10 — Seismic Retrofit for Existing Villas: Check the Load Path Before the Facelift](notes/2026-12-10-seismic-retrofit-existing-villas.md)
