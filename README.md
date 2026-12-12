@@ -19,3 +19,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-10 — Phased Hotel Refurbishment: Release Rooms Only After Water-System Sign-Off](notes/2026-12-10-hotel-water-reopening-gate.md)
 - [2026-12-10 — Seismic Retrofit for Existing Villas: Check the Load Path Before the Facelift](notes/2026-12-10-seismic-retrofit-existing-villas.md)
 - [2026-12-11 — Restaurant Fit-Out: Prove Kitchen Extract Cleaning Access Before Closing the Ceiling](notes/2026-12-11-kitchen-extract-cleaning-access.md)
+- [2026-12-12 — Natural Stone Worktops: Agree the Support Layout Before Releasing the Slab](notes/2026-12-12-stone-worktop-support-handover.md)
