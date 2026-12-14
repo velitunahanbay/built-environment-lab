@@ -21,3 +21,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-11 — Restaurant Fit-Out: Prove Kitchen Extract Cleaning Access Before Closing the Ceiling](notes/2026-12-11-kitchen-extract-cleaning-access.md)
 - [2026-12-12 — Natural Stone Worktops: Agree the Support Layout Before Releasing the Slab](notes/2026-12-12-stone-worktop-support-handover.md)
 - [2026-12-13 — Replacement Windows: Price the Route That Takes Rain Back Outside](notes/2026-12-13-window-replacement-water-management.md)
+- [2026-12-14 — AI RFI and Submittal Agents: Keep the Approval Gate, Automate the Draft](notes/2026-12-14-ai-rfi-submittal-approval-gate.md)
