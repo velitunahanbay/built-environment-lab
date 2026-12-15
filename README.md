@@ -22,3 +22,5 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-12 — Natural Stone Worktops: Agree the Support Layout Before Releasing the Slab](notes/2026-12-12-stone-worktop-support-handover.md)
 - [2026-12-13 — Replacement Windows: Price the Route That Takes Rain Back Outside](notes/2026-12-13-window-replacement-water-management.md)
 - [2026-12-14 — AI RFI and Submittal Agents: Keep the Approval Gate, Automate the Draft](notes/2026-12-14-ai-rfi-submittal-approval-gate.md)
+- [2026-12-14 — Data-Centre Water Use: Draw the Meter Boundary Before Comparing Cooling Bids](notes/2026-12-14-data-centre-water-metering-boundary.md)
+- [2026-12-15 — Occupied Retrofit: Release Each Strip-Out Zone Separately](notes/2026-12-15-occupied-retrofit-isolation-before-stripout.md)
