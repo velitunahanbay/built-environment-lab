@@ -24,3 +24,5 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-14 — AI RFI and Submittal Agents: Keep the Approval Gate, Automate the Draft](notes/2026-12-14-ai-rfi-submittal-approval-gate.md)
 - [2026-12-14 — Data-Centre Water Use: Draw the Meter Boundary Before Comparing Cooling Bids](notes/2026-12-14-data-centre-water-metering-boundary.md)
 - [2026-12-15 — Occupied Retrofit: Release Each Strip-Out Zone Separately](notes/2026-12-15-occupied-retrofit-isolation-before-stripout.md)
+- [2026-12-16 — Office-to-Hotel Conversion: Underwrite Rooms by Façade Bay](notes/2026-12-16-daylight-hotel-conversion-room-yield.md)
+- [2026-12-17 — Rooftop PV Retrofit: Ask for the Ballast Map, Not Just the Average Weight](notes/2026-12-17-rooftop-pv-structural-screen.md)
