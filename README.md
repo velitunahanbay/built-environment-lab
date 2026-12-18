@@ -26,3 +26,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-15 — Occupied Retrofit: Release Each Strip-Out Zone Separately](notes/2026-12-15-occupied-retrofit-isolation-before-stripout.md)
 - [2026-12-16 — Office-to-Hotel Conversion: Underwrite Rooms by Façade Bay](notes/2026-12-16-daylight-hotel-conversion-room-yield.md)
 - [2026-12-17 — Rooftop PV Retrofit: Ask for the Ballast Map, Not Just the Average Weight](notes/2026-12-17-rooftop-pv-structural-screen.md)
+- [2026-12-18 — Hotel Retrofit Acoustics: Test the Junction Before Repeating the Room](notes/2026-12-18-hotel-retrofit-acoustic-mockup.md)
