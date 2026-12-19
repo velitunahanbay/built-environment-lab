@@ -27,3 +27,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-16 — Office-to-Hotel Conversion: Underwrite Rooms by Façade Bay](notes/2026-12-16-daylight-hotel-conversion-room-yield.md)
 - [2026-12-17 — Rooftop PV Retrofit: Ask for the Ballast Map, Not Just the Average Weight](notes/2026-12-17-rooftop-pv-structural-screen.md)
 - [2026-12-18 — Hotel Retrofit Acoustics: Test the Junction Before Repeating the Room](notes/2026-12-18-hotel-retrofit-acoustic-mockup.md)
+- [2026-12-19 — Data Centre Commissioning: Script the Failure Before Handing Over the Keys](notes/2026-12-19-data-centre-integrated-systems-testing.md)
