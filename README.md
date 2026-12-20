@@ -28,4 +28,5 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-17 — Rooftop PV Retrofit: Ask for the Ballast Map, Not Just the Average Weight](notes/2026-12-17-rooftop-pv-structural-screen.md)
 - [2026-12-18 — Hotel Retrofit Acoustics: Test the Junction Before Repeating the Room](notes/2026-12-18-hotel-retrofit-acoustic-mockup.md)
 - [2026-12-19 — Data Centre Commissioning: Script the Failure Before Handing Over the Keys](notes/2026-12-19-data-centre-integrated-systems-testing.md)
+- [2026-12-20 — Air-Barrier Closeout: Inspect Penetrations Before They Disappear](notes/2026-12-20-air-barrier-penetration-closeout.md)
 - [2026-12-20 — Heat Pump Retrofits for Large Villas: Size to the Measured Heat Loss, Not the Boiler Nameplate](notes/2026-12-20-heat-pump-villa-retrofit-heat-loss.md)
