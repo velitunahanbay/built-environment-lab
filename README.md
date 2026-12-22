@@ -31,3 +31,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-20 — Air-Barrier Closeout: Inspect Penetrations Before They Disappear](notes/2026-12-20-air-barrier-penetration-closeout.md)
 - [2026-12-20 — Heat Pump Retrofits for Large Villas: Size to the Measured Heat Loss, Not the Boiler Nameplate](notes/2026-12-20-heat-pump-villa-retrofit-heat-loss.md)
 - [2026-12-21 — Restaurant Fit-Out: Prove Grease Separator Service Access Before Ordering the Kitchen](notes/2026-12-21-restaurant-grease-separator-access.md)
+- [2026-12-22 — Grid-Interactive Buildings: Prove the Flexible Load Before Sizing the Battery](notes/2026-12-22-grid-interactive-buildings-flexible-load.md)
