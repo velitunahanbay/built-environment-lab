@@ -32,3 +32,7 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-20 — Heat Pump Retrofits for Large Villas: Size to the Measured Heat Loss, Not the Boiler Nameplate](notes/2026-12-20-heat-pump-villa-retrofit-heat-loss.md)
 - [2026-12-21 — Restaurant Fit-Out: Prove Grease Separator Service Access Before Ordering the Kitchen](notes/2026-12-21-restaurant-grease-separator-access.md)
 - [2026-12-22 — Grid-Interactive Buildings: Prove the Flexible Load Before Sizing the Battery](notes/2026-12-22-grid-interactive-buildings-flexible-load.md)
+- [2026-12-22 — Façade Refurbishment: Verify the Substrate Before Ordering the Fixings](notes/2026-12-22-facade-fixing-substrate-verification.md)
+- [2026-12-23 — Flooring Refurbishment: Release the Subfloor Before Booking the Laying Crew](notes/2026-12-23-floor-moisture-release.md)
+- [2026-12-24 — Hotel Bathroom Refurbishment: Budget the Waterproofing Test Capacity, Not Just the Tiling Crew](notes/2026-12-24-wet-room-waterproofing-test-capacity.md)
+- [2026-12-24 — Circular Refurbishment: Audit the Strip-Out Before Pricing the Skips](notes/2026-12-24-pre-demolition-audit-strip-out.md)
