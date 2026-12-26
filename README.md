@@ -36,3 +36,5 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-23 — Flooring Refurbishment: Release the Subfloor Before Booking the Laying Crew](notes/2026-12-23-floor-moisture-release.md)
 - [2026-12-24 — Hotel Bathroom Refurbishment: Budget the Waterproofing Test Capacity, Not Just the Tiling Crew](notes/2026-12-24-wet-room-waterproofing-test-capacity.md)
 - [2026-12-24 — Circular Refurbishment: Audit the Strip-Out Before Pricing the Skips](notes/2026-12-24-pre-demolition-audit-strip-out.md)
+- [2026-12-25 — Data Centre UPS Procurement: Compare Runtime on the Surviving Power Path](notes/2026-12-25-ups-runtime-surviving-path.md)
+- [2026-12-26 — Villa Retrofit: Buy Overnight EV Charging Capacity, Not Just Charger Nameplate Power](notes/2026-12-26-villa-ev-charging-capacity.md)
