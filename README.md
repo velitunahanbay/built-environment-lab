@@ -45,3 +45,4 @@ Daily research, notes and tools on architecture, AI, data centers and the built 
 - [2026-12-30 — Hotel Refurbishment: Approve the Clear Opening Before Ordering the Doorsets](notes/2026-12-30-hotel-door-clear-opening.md)
 - [2026-12-31 — Office Lighting Retrofit: Measure the Incremental Return on Controls](notes/2026-12-31-office-lighting-controls-incremental-savings.md)
 - [2027-01-01 — Concrete Balcony Refurbishment: Pair Carbonation Depth with Actual Reinforcement Cover](notes/2027-01-01-concrete-carbonation-cover-survey.md)
+- [2027-01-02 — Restaurant Fit-Out: Budget Absorption Before Freezing the Reflected Ceiling Plan](notes/2027-01-02-restaurant-reverberation-absorption-budget.md)
